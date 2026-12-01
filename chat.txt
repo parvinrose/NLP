@@ -1,0 +1,1606 @@
+Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+[5/18/26, 6:42:18 PM] - [Call]
+[5/20/26, 12:05:52 PM] - [Call]
+[5/21/26, 4:31:37 PM] - [Call]
+[5/22/26, 6:17:24 PM] - [Call]
+[6/17/26, 6:16:42 PM] - [Call]
+[6/24/26, 6:17:28 PM] - [Call]
+[6/24/26, 6:18:29 PM] - [Call]
+[6/24/26, 6:38:45 PM] - [Call]
+[7/3/26, 4:18:11 PM] - [Call]
+[7/17/26, 5:43:11 PM] - [Call]
+[7/30/26, 5:58:41 PM] - [Call]
+[8/20/26, 1:12:05 PM] - [Call]
+[8/20/26, 1:12:33 PM] - [Call]
+[8/21/26, 12:03:37 PM] - [Call]
+[8/26/26, 11:12:36 AM] - [Call]
+[9/7/26, 11:42:48 AM] - [Call]
+[9/7/26, 6:32:23 PM] - [Call]
+[9/7/26, 6:34:11 PM] - [Call]
+[9/15/26, 9:44:00 AM] You: <voice message omitted>
+[9/15/26, 10:24:42 AM] Pooja Mentor Hopes AI: ok mam
+[9/15/26, 10:33:49 AM] Pooja Mentor Hopes AI: [Forwarded] <document omitted> SVMClassifier .ipynb
+[9/15/26, 10:35:38 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 10:35:47 AM] Pooja Mentor Hopes AI: <image omitted>
+[9/15/26, 10:35:55 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 10:52:10 AM] You: <voice message omitted>
+[9/15/26, 10:52:54 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 10:53:15 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 10:55:23 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 10:55:28 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 11:03:44 AM] Pooja Mentor Hopes AI: mam
+[9/15/26, 11:03:47 AM] Pooja Mentor Hopes AI: ??
+[9/15/26, 11:05:34 AM] You: Ok mam
+[9/15/26, 11:14:41 AM] You: <voice message omitted>
+[9/15/26, 11:15:31 AM] You: <voice message omitted>
+[9/15/26, 11:15:43 AM] You: <voice message omitted>
+[9/15/26, 11:17:25 AM] Pooja Mentor Hopes AI: Okay mam
+[9/15/26, 11:17:30 AM] Pooja Mentor Hopes AI: Kindly share it mam
+[9/15/26, 11:18:06 AM] You: <image omitted>
+[9/15/26, 11:19:51 AM] Pooja Mentor Hopes AI: full code ma
+[9/15/26, 11:19:52 AM] Pooja Mentor Hopes AI: mam
+[9/15/26, 11:20:13 AM] Pooja Mentor Hopes AI: kindly upload in github or we can connect now ??
+[9/15/26, 11:20:16 AM] You: <voice message omitted>
+[9/15/26, 11:20:30 AM] You: <voice message omitted>
+[9/15/26, 11:20:38 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 11:21:11 AM] You: Mam we connect ha
+[9/15/26, 11:22:43 AM] Pooja Mentor Hopes AI: id password mam
+[9/15/26, 11:23:37 AM] You: Id : 210982476
+Password 66991
+[9/15/26, 11:26:42 AM] You: Mam
+[9/15/26, 11:27:03 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 11:27:55 AM] You: Ok mam
+[9/15/26, 11:28:58 AM] - [Call]
+[9/15/26, 11:36:25 AM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:07:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[9/15/26, 3:19:16 PM] You: <voice message omitted>
+[9/15/26, 3:25:55 PM] Pooja Mentor Hopes AI: Yes mam
+[9/15/26, 3:26:40 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 4:54:20 PM] You: <voice message omitted>
+[9/15/26, 4:54:49 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/15/26, 4:55:08 PM] You: Ok mam
+[9/15/26, 7:24:58 PM] You: <voice message omitted>
+[9/15/26, 7:32:38 PM] You: <image omitted>
+[9/15/26, 8:36:33 PM] Pooja Mentor Hopes AI: I will Check tomorrow mam
+[9/16/26, 10:09:36 AM] Pooja Mentor Hopes AI: can we connect mam
+[9/16/26, 10:13:22 AM] You: Iam in meeting so can connect later
+[9/16/26, 10:14:39 AM] Pooja Mentor Hopes AI: ok mam
+[9/16/26, 10:53:58 AM] You: Mam we can connect
+[9/16/26, 10:54:02 AM] You: Now ha mam
+[9/16/26, 10:55:23 AM] Pooja Mentor Hopes AI: Okay mam
+[9/16/26, 10:57:44 AM] Pooja Mentor Hopes AI: mam??
+[9/16/26, 10:58:00 AM] You: Mam
+[9/16/26, 10:58:47 AM] You: Id  210982476
+Password 15101
+[9/16/26, 10:58:53 AM] Pooja Mentor Hopes AI: Okay mam
+[9/16/26, 11:00:44 AM] Pooja Mentor Hopes AI: one minute mam
+[9/16/26, 11:00:54 AM] You: Ok mam
+[9/16/26, 11:03:03 AM] - [Call]
+[9/16/26, 11:33:03 AM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:29:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[9/16/26, 2:09:02 PM] You: <voice message omitted>
+[9/16/26, 2:15:10 PM] You: <voice message omitted>
+[9/16/26, 2:21:55 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 2:22:10 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 2:27:00 PM] You: <voice message omitted>
+[9/16/26, 2:28:20 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 4:29:44 PM] You: <image omitted> mam ok va
+[9/16/26, 4:30:23 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 4:31:07 PM] Pooja Mentor Hopes AI: https://www.linkedin.com/in/devi-srinivasan-46609a1aa/
+[9/16/26, 4:31:17 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 4:32:53 PM] You: Ok mam
+[9/16/26, 4:34:59 PM] You: <voice message omitted>
+[9/16/26, 4:36:56 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 4:37:42 PM] You: <image omitted>
+[9/16/26, 4:38:56 PM] Pooja Mentor Hopes AI: great work super mam
+[9/16/26, 4:40:52 PM] You: <voice message omitted>
+[9/16/26, 4:42:48 PM] You: <voice message omitted>
+[9/16/26, 4:43:50 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 5:20:38 PM] You: Ok mam
+[9/16/26, 5:20:48 PM] You: <voice message omitted>
+[9/16/26, 5:21:36 PM] Pooja Mentor Hopes AI: Okay mam
+[9/16/26, 5:37:45 PM] You: <image omitted>
+[9/16/26, 5:45:25 PM] Pooja Mentor Hopes AI: super mam
+[9/16/26, 5:46:51 PM] You: <voice message omitted>
+[9/16/26, 5:47:04 PM] Pooja Mentor Hopes AI: Okay mam
+[9/16/26, 5:47:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/16/26, 6:15:55 PM] You: You deleted this message
+[9/16/26, 6:23:44 PM] Pooja Mentor Hopes AI: mam
+[9/16/26, 6:24:53 PM] You: <voice message omitted>
+[9/16/26, 6:28:05 PM] Pooja Mentor Hopes AI: Okay mam
+[9/16/26, 6:40:44 PM] You: <voice message omitted>
+[9/16/26, 6:41:46 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 11:44:13 AM] You: <voice message omitted>
+[9/17/26, 11:45:15 AM] You: <voice message omitted>
+[9/17/26, 11:49:16 AM] Pooja Mentor Hopes AI: When can we connect mam
+[9/17/26, 11:50:09 AM] You: id: 210982476
+[9/17/26, 11:50:16 AM] You: password:
+[9/17/26, 11:50:27 AM] You: 72356
+[9/17/26, 11:50:47 AM] Pooja Mentor Hopes AI: can we connect at 12pm mam
+[9/17/26, 11:51:54 AM] You: ok mam
+[9/17/26, 11:57:06 AM] You: Mam my explanation ok va
+[9/17/26, 11:57:16 AM] - [Call]
+[9/17/26, 12:01:49 PM] You: Mam
+[9/17/26, 12:03:09 PM] Pooja Mentor Hopes AI: one minute mam'
+[9/17/26, 12:03:25 PM] You: Ok mam
+[9/17/26, 12:06:15 PM] - [Call]
+[9/17/26, 12:09:58 PM] Pooja Mentor Hopes AI: https://meet.google.com/bbc-fzft-dzq
+[9/17/26, 12:10:00 PM] Pooja Mentor Hopes AI: join mam
+[9/17/26, 12:11:06 PM] - [Call]
+[9/17/26, 12:21:39 PM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:12:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[9/17/26, 2:15:29 PM] You: <video omitted>
+[9/17/26, 2:18:07 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 2:18:17 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 2:19:13 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 2:20:16 PM] Pooja Mentor Hopes AI: This message was deleted
+[9/17/26, 2:21:51 PM] You: Ok
+[9/17/26, 2:21:53 PM] You: .mam
+[9/17/26, 2:35:37 PM] Pooja Mentor Hopes AI: 🎉 Congratulations! 🎉
+
+You have been selected as one of the Top Performers of the Week for your consistent study routine, strong dedication, and continuous learning progress. 🌟
+
+This is your 2nd consecutive week as a Top Performer — your consistency and commitment are truly commendable! 👏 Keep up the great work and continue inspiring others. 💪✨
+
+To celebrate your achievement, we would love to feature you in our LinkedIn community as well as on Mrs. Ramisha Rani’s LinkedIn profile.
+
+Kindly confirm your consent to share your LinkedIn profile link as part of the announcement.
+
+We’re excited to highlight your success — waiting for your confirmation! 🚀😊
+[9/17/26, 3:23:40 PM] You: <video omitted>
+[9/17/26, 3:29:52 PM] Pooja Mentor Hopes AI: ok mam
+[9/17/26, 3:29:57 PM] Pooja Mentor Hopes AI: description
+[9/17/26, 3:30:14 PM] You: <voice message omitted>
+[9/17/26, 3:31:41 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 3:31:47 PM] Pooja Mentor Hopes AI: Yes mam
+[9/17/26, 3:47:51 PM] You: Project: Software Defect Prediction using Machine Learning
+
+I’m happy to share my recent Machine Learning project — Software Defect Prediction.
+
+The main goal of this project is to predict whether a software module may have a possible defect based on its software metric values.
+
+For this project, I worked with software metrics, performed data preprocessing, evaluated different classification algorithms, and selected a suitable model based on its performance.
+
+I also deployed the trained model using Flask, where users can enter software metric values through a simple web interface and receive a prediction such as “No Defect” or “Defect Detected.”
+
+Why is this useful?
+
+In a real software project, there can be a large number of modules. Checking every module manually can require significant time and effort. An early prediction can help developers and testing teams identify modules that may need more attention and further testing.
+
+This project helped me understand the complete workflow from data preprocessing and model evaluation to machine learning deployment and real-world prediction.
+
+Key Technologies:
+Python | Pandas | Scikit-learn | Machine Learning | Logistic Regression | Flask | HTML
+
+This project was a valuable learning experience in understanding how Machine Learning can be applied to support software quality and early defect identification.
+
+#MachineLearning #Python #SoftwareDefectPrediction #Flask #ScikitLearn #ArtificialIntelligence #DataScience #MachineLearningProject #SoftwareDevelopment #LearningJourney
+[9/17/26, 3:56:58 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 4:01:58 PM] You: <voice message omitted>
+[9/17/26, 4:02:27 PM] Pooja Mentor Hopes AI: Yes mam
+[9/17/26, 4:02:36 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 4:02:42 PM] You: <voice message omitted>
+[9/17/26, 4:03:10 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 4:05:32 PM] You: AI-Based Software Defect Prediction
+
+I’m excited to share my recent work on AI-Based Software Defect Prediction, where Machine Learning is used to predict whether a software module may have a possible defect based on its software metric values.
+
+The main objective is to provide an early indication of potential software defects, helping development and testing teams identify modules that may require additional attention and testing.
+
+What I worked on
+
+• Prepared and preprocessed the software dataset
+• Analyzed relevant software metrics
+• Evaluated multiple Machine Learning classification algorithms
+• Selected a suitable model based on its performance
+• Trained the final prediction model
+• Integrated the trained model with a Flask web application
+• Created a simple interface for entering software metric values
+• Generated predictions such as “No Defect” and “Defect Detected”
+
+ Why this matters
+
+In real-world software development, applications can contain a large number of modules. Manually checking every module with the same level of attention can require considerable time and effort.
+
+An AI-based prediction system can provide an early indication of modules that may need further investigation, helping teams focus their testing and review efforts more effectively.
+
+ Key Technologies
+
+Python | Pandas | Scikit-learn | Machine Learning | Logistic Regression | Flask | HTML
+
+This work gave me practical experience in taking a Machine Learning solution from data preprocessing and model evaluation to deployment and real-world prediction.
+
+I’m continuing to build my skills in Artificial Intelligence, Machine Learning, and Software Development by working on practical, real-world applications.
+
+#ArtificialIntelligence #MachineLearning #Python #SoftwareDefectPrediction #Flask #ScikitLearn #DataScience #MachineLearningProject #SoftwareDevelopment #AI
+[9/17/26, 4:05:38 PM] You: Mam this ok va
+[9/17/26, 4:05:54 PM] Pooja Mentor Hopes AI: ok mam
+[9/17/26, 4:06:08 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 4:13:02 PM] You: Ok mam
+[9/17/26, 4:17:10 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 4:20:57 PM] Pooja Mentor Hopes AI: PLAN to attend mock mam
+[9/17/26, 4:32:32 PM] You: Ok mam
+[9/17/26, 4:33:03 PM] Pooja Mentor Hopes AI: kindly share post link mam
+[9/17/26, 4:33:14 PM] You: <voice message omitted>
+[9/17/26, 4:33:33 PM] Pooja Mentor Hopes AI: ok mam
+[9/17/26, 4:45:52 PM] You: <image omitted>
+[9/17/26, 4:46:10 PM] You: https://www.linkedin.com/in/parvin-a-528375350/recent-activity/all/
+[9/17/26, 4:46:32 PM] Pooja Mentor Hopes AI: ok mam
+[9/17/26, 5:04:58 PM] You: <voice message omitted>
+[9/17/26, 5:11:29 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 5:12:06 PM] You: okmam
+[9/17/26, 5:12:25 PM] You: Ma’am, you didn’t just help me with my projects; you taught me how to approach and develop a project on my own.
+
+Now, if I’m given any Machine Learning problem statement, I have a basic understanding of how to identify and analyze the problem. I can understand whether Machine Learning is suitable for the problem, whether it comes under Supervised or Unsupervised Learning, and whether it is a Classification or Regression problem.
+
+I also have an understanding of how to select algorithms, train and evaluate the model, save the model, and deploy it. I’ve learned how to take user input, process it properly, make predictions, and build an end-to-end Machine Learning project using Flask.
+
+Because of the guidance you gave me throughout my projects, I now have a clear idea of how to approach a project from the problem statement to deployment.
+
+I know I still have a lot more to learn, but now I have the confidence and basic understanding to start and develop a Machine Learning project on my own.
+
+Thank you so much for guiding me and helping me throughout my learning journey, Ma’am.
+[9/17/26, 5:13:44 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 5:14:38 PM] You: ok mam
+[9/17/26, 6:19:28 PM] You: <voice message omitted>
+[9/17/26, 6:31:30 PM] Pooja Mentor Hopes AI: In mock mam
+[9/17/26, 6:32:01 PM] You: <voice message omitted>
+[9/17/26, 6:54:28 PM] Pooja Mentor Hopes AI: Super mam🥳🥳🥳
+[9/17/26, 6:55:32 PM] Pooja Mentor Hopes AI: Okay mam
+[9/17/26, 6:55:57 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 6:56:03 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 6:56:57 PM] You: <voice message omitted>
+[9/17/26, 7:04:16 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 7:04:21 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/17/26, 7:20:52 PM] You: <voice message omitted>
+[9/18/26, 10:10:00 AM] Pooja Mentor Hopes AI: This message was deleted
+[9/18/26, 10:10:38 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 10:10:46 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 10:15:06 AM] You: <voice message omitted>
+[9/18/26, 10:18:23 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 10:18:41 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 10:21:42 AM] You: <voice message omitted>
+[9/18/26, 10:24:35 AM] Pooja Mentor Hopes AI: Okay mam
+[9/18/26, 12:53:04 PM] You: <image omitted>
+[9/18/26, 12:53:25 PM] You: <voice message omitted>
+[9/18/26, 12:55:08 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 12:55:23 PM] Pooja Mentor Hopes AI: sep='\t'
+[9/18/26, 12:56:45 PM] You: <voice message omitted>
+[9/18/26, 1:03:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 1:03:48 PM] You: <voice message omitted>
+[9/18/26, 1:04:43 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/18/26, 6:37:24 PM] You: <voice message omitted>
+[9/18/26, 6:57:28 PM] Pooja Mentor Hopes AI: Okay mam
+[9/19/26, 7:33:33 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 126 Days
+⏳ Remaining Days: 239 Days
+📆 Remaining Duration Left: 7 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[9/19/26, 10:17:26 AM] Pooja Mentor Hopes AI: hi mam
+[9/19/26, 10:30:29 AM] Pooja Mentor Hopes AI: can we connect at 11 am mam
+[9/19/26, 10:30:42 AM] Pooja Mentor Hopes AI: Saturday, September 19 · 11:00am – 12:00pm
+Time zone: Asia/Kolkata
+Google Meet joining info
+Video call link: https://meet.google.com/dgi-meec-nit
+[9/19/26, 10:31:14 AM] Pooja Mentor Hopes AI: next interview come with resume mam
+[9/19/26, 11:01:02 AM] You: Mam
+[9/19/26, 11:01:55 AM] Pooja Mentor Hopes AI: Mam
+[9/19/26, 11:02:03 AM] Pooja Mentor Hopes AI: Am I audible
+[9/19/26, 11:02:05 AM] Pooja Mentor Hopes AI: ???
+[9/19/26, 11:02:21 AM] You: No mam
+[9/19/26, 11:02:29 AM] You: Not audible
+[9/19/26, 11:02:32 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/19/26, 11:35:04 AM] Pooja Mentor Hopes AI: https://calendar.app.google/33DU8CheDcGrsSjb8
+[9/19/26, 11:35:25 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/19/26, 11:35:57 AM] You: Ok Mam
+[9/19/26, 11:39:04 AM] You: <image omitted>
+[9/19/26, 11:39:12 AM] You: <voice message omitted>
+[9/19/26, 11:39:53 AM] Pooja Mentor Hopes AI: https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1dd0gnM2NrUw7ST4mZ3mUkJ11yB9BE0No4sGeOky7zATWKnlwPDP96O81j2SS4EGSQKKo3LfvV
+[9/19/26, 11:39:58 AM] Pooja Mentor Hopes AI: check this link mam
+[9/19/26, 11:40:49 AM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:35:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[9/19/26, 11:41:58 AM] You: <voice message omitted>
+[9/19/26, 11:44:15 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/19/26, 1:14:06 PM] You: Ok mam
+[9/20/26, 12:55:55 PM] You: <voice message omitted>
+[9/20/26, 12:56:18 PM] You: <document omitted> Parvin_A_Resume_MNC.pdf
+[9/20/26, 3:03:05 PM] Pooja Mentor Hopes AI: I will check and update Monday mam
+[9/21/26, 9:39:32 AM] You: <image omitted> give the dataset and what i here i want tell here
+[9/21/26, 10:20:43 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:22:54 AM] You: <voice message omitted>
+[9/21/26, 10:33:30 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:34:54 AM] You: <voice message omitted>
+[9/21/26, 10:35:32 AM] You: <voice message omitted>
+[9/21/26, 10:40:54 AM] Pooja Mentor Hopes AI: Yes mam
+[9/21/26, 10:41:13 AM] You: <voice message omitted>
+[9/21/26, 10:41:24 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:41:39 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:42:01 AM] You: <voice message omitted>
+[9/21/26, 10:42:21 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:42:32 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:43:00 AM] You: Ok mam
+[9/21/26, 10:46:13 AM] You: <document omitted> preprocessed_dataset.csv
+[9/21/26, 10:48:41 AM] You: <image omitted>
+[9/21/26, 10:48:53 AM] Pooja Mentor Hopes AI: ok mam
+[9/21/26, 10:57:31 AM] You: <voice message omitted>
+[9/21/26, 10:58:39 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 10:59:50 AM] You: <voice message omitted>
+[9/21/26, 11:00:26 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 11:52:05 AM] Pooja Mentor Hopes AI: <image omitted>
+[9/21/26, 11:52:20 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 1:00:14 PM] You: <voice message omitted>
+[9/21/26, 1:00:37 PM] Pooja Mentor Hopes AI: Okay mam
+[9/21/26, 1:04:43 PM] You: <image omitted>
+[9/21/26, 1:05:04 PM] You: <voice message omitted>
+[9/21/26, 1:10:49 PM] Pooja Mentor Hopes AI: ok mam
+[9/21/26, 1:11:24 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 1:35:38 PM] You: <voice message omitted>
+[9/21/26, 2:18:33 PM] Pooja Mentor Hopes AI: Okay mam
+[9/21/26, 4:18:52 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/21/26, 6:01:15 PM] You: <document omitted> preprocessed_dataset.csv
+[9/21/26, 6:01:29 PM] You: <voice message omitted>
+[9/21/26, 6:04:46 PM] Pooja Mentor Hopes AI: It's ok mam
+[9/21/26, 6:25:14 PM] Pooja Mentor Hopes AI: <document omitted> parvin.ipynb
+[9/21/26, 6:25:14 PM] Pooja Mentor Hopes AI: <document omitted> preprocessed_dataset_balanced_train.csv
+[9/21/26, 6:25:17 PM] Pooja Mentor Hopes AI: check this
+[9/21/26, 6:25:28 PM] Pooja Mentor Hopes AI: tomorrow we will discuss resume mam
+[9/21/26, 6:44:45 PM] You: <voice message omitted>
+[9/21/26, 6:44:50 PM] You: <voice message omitted>
+[9/21/26, 6:47:00 PM] Pooja Mentor Hopes AI: Okay mam
+[9/21/26, 6:53:32 PM] You: <image omitted>
+[9/21/26, 6:54:09 PM] Pooja Mentor Hopes AI: super mam👏👏👏
+[9/21/26, 6:54:58 PM] You: <voice message omitted>
+[9/21/26, 6:55:49 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 12:53:32 PM] You: <voice message omitted>
+[9/22/26, 12:54:05 PM] You: <voice message omitted>
+[9/22/26, 12:55:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 12:55:32 PM] Pooja Mentor Hopes AI: https://candidateprofile.hopelearning.net/public/OrJtUOxLePdXrA
+[9/22/26, 12:55:39 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 12:56:09 PM] You: <voice message omitted>
+[9/22/26, 12:56:56 PM] You: <voice message omitted>
+[9/22/26, 12:57:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 12:57:34 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 12:57:37 PM] Pooja Mentor Hopes AI: https://drive.google.com/drive/folders/1XMrQpGmmmOQQYeeu6rbwZOAhNdndCysG
+[9/22/26, 1:11:06 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 3:57:29 PM] You: <voice message omitted>
+[9/22/26, 3:57:52 PM] Pooja Mentor Hopes AI: ok super mam
+[9/22/26, 3:58:04 PM] Pooja Mentor Hopes AI: kindly update project in resume
+[9/22/26, 3:58:11 PM] You: Ok mam
+[9/22/26, 3:59:36 PM] You: <voice message omitted>
+[9/22/26, 3:59:56 PM] You: <document omitted> Parvin_A_Resume_MNC.pdf
+[9/22/26, 4:00:05 PM] You: <voice message omitted>
+[9/22/26, 4:01:26 PM] Pooja Mentor Hopes AI: Take care mam
+[9/22/26, 4:01:41 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 4:02:14 PM] You: <voice message omitted>
+[9/22/26, 4:04:12 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/22/26, 6:31:09 PM] You: <voice message omitted>
+[9/22/26, 6:32:51 PM] Pooja Mentor Hopes AI: take care mam
+[9/22/26, 6:33:05 PM] Pooja Mentor Hopes AI: no problem mam take care your health mam
+[9/22/26, 6:33:19 PM] You: Ok mam
+[9/23/26, 9:45:04 AM] You: <image omitted>
+[9/23/26, 9:45:24 AM] You: <image omitted>
+[9/23/26, 9:45:59 AM] You: <voice message omitted>
+[9/23/26, 9:46:36 AM] You: <voice message omitted>
+[9/23/26, 10:17:09 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/23/26, 10:17:14 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/23/26, 10:24:40 AM] You: <voice message omitted>
+[9/23/26, 10:26:34 AM] Pooja Mentor Hopes AI: Yes mam
+[9/23/26, 10:54:15 AM] You: this the output of algorithm
+Model	Accuracy	Defect Precision	Defect Recall	Defect F1
+Logistic Regression	89%	40%	13%	20%
+KNN	90%	0%	0%	0%
+Decision Tree	88%	20%	7%	10%
+Naive Bayes	88%	29%	13%	18%
+Random Forest	90%	0%	0%	0%
+[9/23/26, 10:54:49 AM] You: <voice message omitted>
+[9/23/26, 10:55:48 AM] Pooja Mentor Hopes AI: Can we connect
+[9/23/26, 10:57:15 AM] You: Ok mam
+[9/23/26, 10:57:49 AM] You: Id  210982476
+Password 75972
+[9/23/26, 10:58:58 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/23/26, 10:59:39 AM] - [Call]
+[9/23/26, 11:03:33 AM] You: https://github.com/parvinrose/new
+[9/23/26, 11:14:39 AM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:10:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[9/23/26, 5:05:55 PM] You: <voice message omitted>
+[9/23/26, 5:06:14 PM] Pooja Mentor Hopes AI: Take care mam
+[9/24/26, 6:21:49 PM] You: <voice message omitted>
+[9/24/26, 6:27:45 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/24/26, 6:38:49 PM] You: Ok mam
+[9/25/26, 6:31:38 PM] You: <voice message omitted>
+[9/25/26, 6:59:13 PM] Pooja Mentor Hopes AI: OK MAM SUPER GOOD UDERSTANDING MAM
+[9/25/26, 6:59:21 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/25/26, 6:59:38 PM] You: Ok mam
+[9/26/26, 7:33:50 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 133 Days
+⏳ Remaining Days: 232 Days
+📆 Remaining Duration Left: 7 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[9/28/26, 6:36:36 PM] You: <voice message omitted>
+[9/28/26, 7:00:41 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/28/26, 7:02:06 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/29/26, 6:08:52 PM] You: <voice message omitted>
+[9/29/26, 6:09:52 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/29/26, 6:13:23 PM] You: ok mam
+[9/29/26, 6:31:20 PM] You: <voice message omitted>
+[9/29/26, 6:36:43 PM] Pooja Mentor Hopes AI: ok mam
+[9/29/26, 6:37:04 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[9/29/26, 6:37:20 PM] You: Ok mam
+[9/30/26, 5:17:33 PM] You: <voice message omitted>
+[9/30/26, 5:19:04 PM] Pooja Mentor Hopes AI: Okay mam super
+[9/30/26, 5:19:38 PM] Pooja Mentor Hopes AI: Many many happy happy returns of the day mam 🎉🎉🎉🎉🎉🎉🥳🎉🎉🎉
+[9/30/26, 5:26:36 PM] You: Thanks mam
+[10/1/26, 12:29:56 PM] You: “Central Tendency is a statistical concept used in Data Science to find the central or representative value of a dataset. It helps us understand the center of the data. The three main measures of central tendency are Mean, Median, and Mode
+[10/1/26, 12:30:41 PM] You: <voice message omitted>
+[10/1/26, 12:32:53 PM] Pooja Mentor Hopes AI: Super mam 🥳🥳🥳
+[10/1/26, 5:05:04 PM] You: <voice message omitted>
+[10/1/26, 5:09:24 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/1/26, 5:10:12 PM] You: Ok mam
+[10/1/26, 5:16:43 PM] You: <image omitted>
+[10/1/26, 5:21:38 PM] Pooja Mentor Hopes AI: super mam👏👏👏
+[10/1/26, 6:18:19 PM] You: <voice message omitted>
+[10/1/26, 6:20:38 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/1/26, 6:22:11 PM] You: Ok mam
+[10/2/26, 12:07:02 PM] You: <voice message omitted>
+[10/2/26, 1:56:56 PM] Pooja Mentor Hopes AI: Okay mam good understanding
+[10/3/26, 7:34:38 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 140 Days
+⏳ Remaining Days: 225 Days
+📆 Remaining Duration Left: 7 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/5/26, 2:19:51 PM] Pooja Mentor Hopes AI: Hi , kindly share a quick update with me about what you are currently studying and how your learning progress is going.
+
+Please mention:
+• What topic/module you are studying
+• What you have completed so far
+• What you are planning to study next
+
+This will help me understand your progress and support you better. Thank you! 😊
+[10/5/26, 4:08:34 PM] You: Deep learning modules i learning 
+At first, I was only doing translations here and not really doing anything else. Initially, I didn’t know anything at all. But now, to some extent, I know what Python is, what machine learning is, what data science is, and what MySQL is. But I still have some doubts about how they actually work.
+
+Currently, I am studying deep learning. Now I have understood what deep learning is and how we use deep learning. So, I have come this far, and I feel that I am improving little by little.
+
+I still want to improve myself more. I have some doubts about how I should study based on scenarios and real-time situations. I want to learn these things little by little.
+
+Once I learn these concepts, I know how to use them in a project and how to build a project end-to-end, including what technologies or concepts I need to use.
+
+But when it comes to scenario-based questions, I still have a lot of doubts about how to approach and solve them. So, I want to study and practice these doubts little by little.
+
+Apart from that, I feel that I am improving quite a lot in terms of understanding the models. Right now, my main focus is to improve my scenario-based and real-time problem-solving skills.
+[10/5/26, 4:10:04 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/5/26, 5:17:26 PM] Pooja Mentor Hopes AI: Email: parvin90523@gmail.com
+Name: parvin A
+Mobile Number: 8220658432
+Current Module: Week-11: Deep Learning Module
+Last Studied: This week
+Last Date: Mon Oct 05 2026 00:00:00 GMT+0530 (India Standard Time)
+Feedback: Yes I can understand but it will take some time to understand the topic.
+Anything: At first, I was only doing translations here and not really doing anything else. Initially, I didn’t know anything at all. But now, to some extent, I know what Python is, what machine learning is, what data science is, and what MySQL is. But I still have some doubts about how they actually work.
+
+Currently, I am studying deep learning. Now I have understood what deep learning is and how we use deep learning. So, I have come this far, and I feel that I am improving little by little.
+
+I still want to improve myself more. I have some doubts about how I should study based on scenarios and real-time situations. I want to learn these things little by little.
+
+Once I learn these concepts, I know how to use them in a project and how to build a project end-to-end, including what technologies or concepts I need to use.
+
+But when it comes to scenario-based questions, I still have a lot of doubts about how to approach and solve them. So, I want to study and practice these doubts little by little.
+
+Apart from that, I feel that I am improving quite a lot in terms of understanding the models. Right now, my main focus is to improve my scenario-based and real-time problem-solving skills.
+Mentor Name: 7305067047(Ms.Pooja)
+Mentor Reply Time Taken: ⏱ Quick Response (15–30 minutes)
+[10/5/26, 5:17:33 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/5/26, 5:19:16 PM] Pooja Mentor Hopes AI: https://chatgpt.com/share/6ac38eab-05dc-83e9-aad2-92fec5a99c1b
+[10/5/26, 6:17:31 PM] You: <voice message omitted>
+[10/5/26, 6:21:54 PM] Pooja Mentor Hopes AI: Yes mam
+[10/5/26, 6:22:06 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/5/26, 6:23:46 PM] You: <voice message omitted>
+[10/5/26, 6:24:20 PM] You: <voice message omitted>
+[10/5/26, 6:27:04 PM] Pooja Mentor Hopes AI: Okay mam
+[10/5/26, 6:27:10 PM] Pooja Mentor Hopes AI: Good understanding mam
+[10/6/26, 11:18:51 AM] You: <voice message omitted>
+[10/6/26, 11:22:20 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/6/26, 11:22:41 AM] You: Ok mam
+[10/6/26, 11:22:48 AM] You: <voice message omitted>
+[10/6/26, 11:24:17 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/6/26, 11:24:35 AM] You: Ok mam
+[10/6/26, 11:24:42 AM] Pooja Mentor Hopes AI: https://meet.google.com/adj-jatq-ddy
+[10/6/26, 11:24:45 AM] Pooja Mentor Hopes AI: join mam
+[10/6/26, 11:26:20 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/6/26, 11:26:36 AM] You: Ok mam
+[10/6/26, 11:37:31 AM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:13:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[10/6/26, 5:18:20 PM] You: mam error
+[10/6/26, 5:18:25 PM] You: <image omitted>
+[10/6/26, 5:21:29 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/6/26, 5:23:06 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/6/26, 6:17:36 PM] You: <voice message omitted>
+[10/6/26, 6:20:05 PM] Pooja Mentor Hopes AI: Okay mam
+[10/7/26, 11:24:43 AM] Pooja Mentor Hopes AI: 🚀 Dear Learners🤍,
+Your experience can change someone’s future ⭐
+Inspire, guide, and motivate others with your review!
+Take a moment to share your Google review 👇
+https://g.page/r/CU_5r7wggC_CEAE/review
+[10/7/26, 6:09:12 PM] You: <voice message omitted>
+[10/7/26, 6:10:46 PM] Pooja Mentor Hopes AI: Super good understanding mam
+[10/8/26, 5:23:09 PM] You: <image omitted>
+[10/8/26, 5:23:31 PM] You: <voice message omitted>
+[10/8/26, 5:27:19 PM] Pooja Mentor Hopes AI: y_test_digit_eval = y_test_digit
+[10/8/26, 5:27:33 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/8/26, 5:28:41 PM] You: ok mam
+[10/8/26, 5:37:39 PM] Pooja Mentor Hopes AI: did you got it?
+[10/8/26, 6:20:58 PM] You: Yes mam
+[10/8/26, 6:23:44 PM] You: <voice message omitted>
+[10/8/26, 6:25:35 PM] Pooja Mentor Hopes AI: ok mam
+[10/9/26, 6:59:45 PM] You: <voice message omitted>
+[10/9/26, 7:00:59 PM] Pooja Mentor Hopes AI: Super mam 👏🏻
+[10/10/26, 7:33:45 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 147 Days
+⏳ Remaining Days: 218 Days
+📆 Remaining Duration Left: 7 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/12/26, 11:49:33 AM] You: https://chatgpt.com/share/6acc7bd9-cb34-83ec-91dd-84b23e1f606e?ogimg=plain
+[10/12/26, 11:49:51 AM] You: <voice message omitted>
+[10/12/26, 11:50:34 AM] You: <voice message omitted>
+[10/12/26, 11:52:18 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/12/26, 11:53:03 AM] You: <voice message omitted>
+[10/12/26, 11:56:23 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/12/26, 11:59:38 AM] You: <voice message omitted>
+[10/12/26, 12:04:27 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/12/26, 12:04:36 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/12/26, 12:06:42 PM] You: <voice message omitted>
+[10/12/26, 12:07:04 PM] Pooja Mentor Hopes AI: yes mam
+[10/12/26, 6:34:55 PM] You: <voice message omitted>
+[10/12/26, 6:36:46 PM] Pooja Mentor Hopes AI: good understanding mam
+[10/13/26, 6:41:06 PM] You: <voice message omitted>
+[10/13/26, 6:46:14 PM] Pooja Mentor Hopes AI: super mam good understanding
+[10/14/26, 6:39:01 PM] You: <voice message omitted>
+[10/14/26, 6:48:39 PM] Pooja Mentor Hopes AI: Hi! This is Rubhini.Since Ms.Pooja is on leave ,i'll be handling the chats.Have a Good Day🙂
+[10/14/26, 6:54:33 PM] Pooja Mentor Hopes AI: Excellent mam🌟
+[10/15/26, 6:21:52 PM] You: <voice message omitted>
+[10/15/26, 6:32:19 PM] Pooja Mentor Hopes AI: Okay mam
+[10/16/26, 5:24:39 PM] You: <voice message omitted>
+[10/16/26, 5:26:30 PM] Pooja Mentor Hopes AI: Okay mam
+[10/16/26, 5:26:34 PM] Pooja Mentor Hopes AI: Take care mam
+[10/17/26, 7:33:15 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 154 Days
+⏳ Remaining Days: 211 Days
+📆 Remaining Duration Left: 7 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/17/26, 1:20:13 PM] Pooja Mentor Hopes AI: Email: parvin90523@gmail.com
+Name: Parvin A
+Mobile Number: 8220658432
+Current Module: Week-11: Deep Learning Module
+Last Studied: This week
+Last Date: Thu Oct 15 2026 00:00:00 GMT+0530 (India Standard Time)
+Feedback: Yes I can understand but it will take some time to understand the topic.
+Anything: I understand some concepts, but I am still confused about certain topics in Deep Learning, especially preprocessing techniques. I know what preprocessing is and why we use it, but I am confused about how to apply different preprocessing techniques in practical situations and how to write the code correctly. I need proper guidance to understand when to use each technique, why it is necessary, and how to implement it step by step.
+Apart from that, I am also learning scenario-based questions, but I find them difficult to understand and answer. My teacher suggested using ChatGPT and Google to improve my knowledge. I have been using them, and I understand some concepts, but I still struggle to frame questions and understand how real-time interview questions are asked. I want to improve my problem-solving skills and learn how to approach real-world scenarios.
+Another challenge I face is coding. Even when I understand the concept, I sometimes do not know how to convert it into code or which approach to follow. Preprocessing techniques are particularly confusing for me because I know their purpose, but I am not confident about choosing the right technique for a particular problem and implementing it correctly. I would really appreciate step-by-step guidance, practical examples, coding exercises, and real-time scenario-based questions to help me improve my understanding, coding skills, and confidence in Machine Learning and Deep Learning.
+Mentor Name: 7305067047(Ms.Pooja)
+Mentor Reply Time Taken: ⏱ Quick Response (15–30 minutes)
+[10/17/26, 1:20:26 PM] Pooja Mentor Hopes AI: Hi Parvin mam, it's good that you are putting effort into learning. Don't worry if some concepts take time to understand. Focus on learning preprocessing techniques step by step with practical examples and coding practice. Try to understand the problem first, identify the suitable approach, and then implement it in code. For scenario-based questions, practice understanding the situation and explaining your approach clearly. Keep revising and practising consistently. You will gradually improve your coding skills, problem-solving ability, and confidence. Keep going! 😊
+[10/17/26, 1:20:35 PM] Pooja Mentor Hopes AI: also kindly attend mock mam
+[10/17/26, 2:17:56 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/17/26, 2:18:22 PM] You: Ok mam
+[10/17/26, 2:18:56 PM] You: <voice message omitted>
+[10/17/26, 2:20:03 PM] Pooja Mentor Hopes AI: Okay mam take care mam
+[10/17/26, 2:20:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/21/26, 5:18:36 PM] You: <voice message omitted>
+[10/21/26, 5:22:28 PM] Pooja Mentor Hopes AI: in meet mam
+[10/21/26, 5:22:31 PM] Pooja Mentor Hopes AI: will check
+[10/21/26, 5:33:34 PM] Pooja Mentor Hopes AI: Take care your health mam
+[10/21/26, 5:34:15 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/21/26, 6:26:28 PM] You: <voice message omitted>
+[10/21/26, 6:28:22 PM] Pooja Mentor Hopes AI: Okay mam
+[10/23/26, 10:25:44 AM] You: <voice message omitted>
+[10/23/26, 10:29:17 AM] Pooja Mentor Hopes AI: . Encoding	Convert categorical data into numerical values
+[10/23/26, 10:29:29 AM] Pooja Mentor Hopes AI: . Resizing	Change images to a fixed size
+[10/23/26, 10:29:40 AM] You: <voice message omitted>
+[10/23/26, 10:29:45 AM] Pooja Mentor Hopes AI: Standardization
+[10/23/26, 10:30:06 AM] Pooja Mentor Hopes AI: Data Cleaning	Handle missing values, duplicates, and incorrect data
+[10/23/26, 10:30:36 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:31:36 AM] You: <voice message omitted>
+[10/23/26, 10:31:36 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:32:48 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:33:38 AM] Pooja Mentor Hopes AI: Mam
+[10/23/26, 10:34:34 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:34:51 AM] You: <voice message omitted>
+[10/23/26, 10:35:00 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:35:48 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:36:19 AM] You: <voice message omitted>
+[10/23/26, 10:37:06 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:38:21 AM] You: <voice message omitted>
+[10/23/26, 10:38:29 AM] Pooja Mentor Hopes AI: yes mam
+[10/23/26, 10:38:32 AM] You: Ok mam
+[10/23/26, 10:38:45 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:39:51 AM] You: <voice message omitted>
+[10/23/26, 10:42:22 AM] Pooja Mentor Hopes AI: ok mam
+[10/23/26, 10:42:35 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:42:52 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 10:44:47 AM] You: Ok mam
+[10/23/26, 10:58:03 AM] Pooja Mentor Hopes AI: https://meet.google.com/xef-epib-igs
+[10/23/26, 10:58:06 AM] Pooja Mentor Hopes AI: join mam
+[10/23/26, 10:59:07 AM] You: Mam joined
+[10/23/26, 11:34:33 AM] Pooja Mentor Hopes AI: Thank you for joining the UltraViewer / Gmeet earlier, which lasted 00:34:00. I trust that our discussion addressed your queries effectively. If you need any additional clarification, don't hesitate to let me know!
+[10/23/26, 6:32:14 PM] You: <voice message omitted>
+[10/23/26, 6:34:26 PM] Pooja Mentor Hopes AI: In meeting mam will check
+[10/23/26, 6:45:29 PM] Pooja Mentor Hopes AI: Super mam🥳🥳🥳🥳🥳
+[10/23/26, 6:47:13 PM] Pooja Mentor Hopes AI: Super Good understanding mam
+[10/23/26, 6:47:20 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/23/26, 6:47:40 PM] You: Ok mam
+[10/24/26, 7:36:33 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 161 Days
+⏳ Remaining Days: 204 Days
+📆 Remaining Duration Left: 6 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/26/26, 2:23:47 PM] Pooja Mentor Hopes AI: Email: parvin90523@gmail.com
+Name: Parvin A
+Mobile Number: 8220658432
+Current Module: Week-11: Deep Learning Module
+Last Studied: This week
+Last Date: Fri Oct 23 2026 00:00:00 GMT+0530 (India Standard Time)
+Feedback: Yes I can understand but it will take some time to understand the topic.
+Anything: I know a little about deep learning, but I want to learn more and improve my knowledge. Sometimes, I feel confused because I am not able to understand everything clearly at once. I would like some help to correct my mistakes and understand the concepts better.
+
+My teacher explains the concepts clearly, and when she teaches me, I can understand them well. She also corrects my mistakes, which helps me learn better. So, I have decided to study more sincerely and dedicate more time to learning deep learning. I want to improve my knowledge, understand the concepts clearly, and learn more step by step.
+Mentor Name: 7305067047(Ms.Pooja)
+Mentor Reply Time Taken: ⏱ Quick Response (15–30 minutes)
+[10/26/26, 2:23:56 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/26/26, 6:08:51 PM] You: <voice message omitted>
+[10/26/26, 6:11:31 PM] You: <voice message omitted>
+[10/26/26, 6:13:18 PM] You: <voice message omitted>
+[10/26/26, 6:18:25 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/26/26, 6:19:21 PM] Pooja Mentor Hopes AI: Thank You so much mam☺️
+[10/27/26, 12:00:32 PM] You: https://chatgpt.com/share/6ae044fd-f02c-83e8-8ae1-e210dc991e71?ogimg=plain
+[10/27/26, 12:01:17 PM] You: <voice message omitted>
+[10/27/26, 12:06:56 PM] Pooja Mentor Hopes AI: i will check and updated
+[10/27/26, 12:08:34 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/27/26, 12:10:40 PM] You: Ok mam
+[10/27/26, 12:10:58 PM] You: Ok mam
+[10/27/26, 6:01:35 PM] You: <voice message omitted>
+[10/27/26, 6:04:09 PM] Pooja Mentor Hopes AI: Super mam good understanding 🥳🥳🥳
+[10/28/26, 4:49:01 PM] You: <voice message omitted>
+[10/28/26, 4:51:24 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/28/26, 4:52:08 PM] You: <voice message omitted>
+[10/28/26, 4:55:30 PM] Pooja Mentor Hopes AI: Okay sure mam
+[10/29/26, 6:10:54 PM] You: <image omitted>
+[10/29/26, 6:14:24 PM] You: <voice message omitted>
+[10/29/26, 6:19:53 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/29/26, 6:27:04 PM] You: You deleted this message
+[10/29/26, 6:27:45 PM] Pooja Mentor Hopes AI: Mam
+[10/29/26, 6:28:00 PM] You: <voice message omitted>
+[10/29/26, 6:28:24 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 10:04:39 AM] You: AI-Powered Industrial Defect Detection
+AI-Powered Road Damage & Traffic Monitoring
+AI-Powered Workplace Safety & PPE Detection
+[10/30/26, 10:05:02 AM] You: <voice message omitted>
+[10/30/26, 10:19:52 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 10:43:46 AM] You: <voice message omitted>
+[10/30/26, 10:45:48 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 11:52:25 AM] Pooja Mentor Hopes AI: https://chatgpt.com/share/6ae4378d-60bc-83ee-af47-dda44f0d46fc
+[10/30/26, 11:52:53 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 12:53:53 PM] You: AI-Powered Solar Cell Intelligent Inspection System
+[10/30/26, 12:54:24 PM] You: <voice message omitted>
+[10/30/26, 12:54:55 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 12:55:58 PM] You: <voice message omitted>
+[10/30/26, 12:55:59 PM] Pooja Mentor Hopes AI: https://www.youtube.com/watch?v=yNAr_ZOGluo&t=95s
+[10/30/26, 12:56:22 PM] Pooja Mentor Hopes AI: https://www.google.com/search?q=ai-powered+solar+cell+intelligent+inspection+system+deep+learning+datset&sca_esv=c55da69dae0261d8&rlz=1C1VDKB_enIN1126IN1127&sxsrf=AKL5yDi1BUlXdZ0UqZu2K0NDbCSLq0fpuQ%3A1793345105206&ei=UUbkao2RDMq4seMP5sLokQI&uact=5&oq=ai-powered+solar+cell+intelligent+inspection+system+deep+learning+datset&gs_lp=Egxnd3Mtd2l6LXNlcnAiSGFpLXBvd2VyZWQgc29sYXIgY2VsbCBpbnRlbGxpZ2VudCBpbnNwZWN0aW9uIHN5c3RlbSBkZWVwIGxlYXJuaW5nIGRhdHNldDIEECEYCkj-EVCjA1iKDnABeACQAQCYAZkBoAG0CKoBAzAuOLgBA8gBAPgBAZgCAaACmAGYAwCIBgGSBwMwLjGgB-8LsgcDMC4xuAeYAcIHAzItMcgHB4AIAQ&sclient=gws-wiz-serp#fpstate=ive&vld=cid:18686425,vid:_OmkNfcO7VU,st:292
+[10/30/26, 12:56:38 PM] Pooja Mentor Hopes AI: https://www.google.com/search?q=ai-powered+solar+cell+intelligent+inspection+system+deep+learning+datset&sca_esv=c55da69dae0261d8&rlz=1C1VDKB_enIN1126IN1127&sxsrf=AKL5yDi1BUlXdZ0UqZu2K0NDbCSLq0fpuQ%3A1793345105206&ei=UUbkao2RDMq4seMP5sLokQI&uact=5&oq=ai-powered+solar+cell+intelligent+inspection+system+deep+learning+datset&gs_lp=Egxnd3Mtd2l6LXNlcnAiSGFpLXBvd2VyZWQgc29sYXIgY2VsbCBpbnRlbGxpZ2VudCBpbnNwZWN0aW9uIHN5c3RlbSBkZWVwIGxlYXJuaW5nIGRhdHNldDIEECEYCkj-EVCjA1iKDnABeACQAQCYAZkBoAG0CKoBAzAuOLgBA8gBAPgBAZgCAaACmAGYAwCIBgGSBwMwLjGgB-8LsgcDMC4xuAeYAcIHAzItMcgHB4AIAQ&sclient=gws-wiz-serp#fpstate=ive&vld=cid:61c5f061,vid:KLGMLQQKzNI,st:89
+[10/30/26, 12:56:54 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 12:57:14 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 12:57:22 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 4:11:27 PM] You: kaggle.com/datasets/pythonafroz/solar-panel-images
+[10/30/26, 4:11:53 PM] You: <voice message omitted>
+[10/30/26, 4:13:53 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 4:14:11 PM] You: Ok mam
+[10/30/26, 4:56:54 PM] You: <voice message omitted>
+[10/30/26, 4:57:17 PM] You: <voice message omitted>
+[10/30/26, 5:02:08 PM] Pooja Mentor Hopes AI: Yes mam
+[10/30/26, 5:02:39 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 5:41:24 PM] You: <voice message omitted>
+[10/30/26, 5:42:04 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/30/26, 5:49:05 PM] You: ok mam
+[10/30/26, 6:20:19 PM] You: <voice message omitted>
+[10/30/26, 6:20:58 PM] Pooja Mentor Hopes AI: Okay mam
+[10/30/26, 6:27:49 PM] You: <voice message omitted>
+[10/30/26, 6:28:09 PM] You: <voice message omitted>
+[10/30/26, 6:31:21 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/31/26, 7:34:00 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 168 Days
+⏳ Remaining Days: 197 Days
+📆 Remaining Duration Left: 6 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[10/31/26, 1:25:37 PM] Pooja Mentor Hopes AI: https://lnkd.in/p/g-eSUBgw
+[10/31/26, 1:25:47 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[10/31/26, 2:05:07 PM] You: <voice message omitted>
+[10/31/26, 2:17:29 PM] Pooja Mentor Hopes AI: Okay mam
+[11/2/26, 10:49:23 AM] You: Fabric Roll Defect Detection
+PCB Circuit Board Inspection
+Steel Sheet Defect Detection
+[11/2/26, 10:50:05 AM] You: <voice message omitted>
+[11/2/26, 10:50:47 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 10:50:53 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 10:51:30 AM] You: <voice message omitted>
+[11/2/26, 10:52:10 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 10:53:37 AM] You: Ok mam
+[11/2/26, 12:33:59 PM] You: https://www.kaggle.com/datasets/akhatova/pcb-defects
+[11/2/26, 12:34:10 PM] You: Mam this dataset ok va
+[11/2/26, 12:35:02 PM] You: https://www.kaggle.com/datasets/animeshkumarnayak/pcb-fault-detection
+[11/2/26, 12:35:11 PM] You: Or this dataset ok va
+[11/2/26, 12:36:19 PM] Pooja Mentor Hopes AI: This dataset ok mam
+[11/2/26, 12:36:36 PM] You: You deleted this message
+[11/2/26, 12:37:01 PM] You: In  this two which one mam
+[11/2/26, 12:37:20 PM] Pooja Mentor Hopes AI: This mam
+[11/2/26, 12:37:31 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 12:37:35 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 1:52:47 PM] You: <voice message omitted>
+[11/2/26, 1:53:26 PM] You: <voice message omitted>
+[11/2/26, 2:23:20 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:23:53 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:32:14 PM] You: <voice message omitted>
+[11/2/26, 2:34:01 PM] You: <voice message omitted>
+[11/2/26, 2:35:15 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:35:44 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/2/26, 2:35:48 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:37:07 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:37:23 PM] You: <voice message omitted>
+[11/2/26, 2:38:43 PM] You: <voice message omitted>
+[11/2/26, 2:38:47 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:39:06 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:39:51 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:39:58 PM] You: <voice message omitted>
+[11/2/26, 2:40:38 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:41:03 PM] You: Ok mam
+[11/2/26, 2:41:10 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/2/26, 2:49:52 PM] You: <voice message omitted>
+[11/2/26, 2:50:01 PM] Pooja Mentor Hopes AI: yes mam
+[11/2/26, 6:02:07 PM] You: <voice message omitted>
+[11/2/26, 6:02:59 PM] Pooja Mentor Hopes AI: ok mam👍👏
+[11/3/26, 9:55:09 AM] You: <voice message omitted>
+[11/3/26, 9:55:22 AM] You: <voice message omitted>
+[11/3/26, 10:13:31 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 10:13:49 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 10:19:03 AM] You: <voice message omitted>
+[11/3/26, 10:21:03 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 10:23:59 AM] You: Ok
+[11/3/26, 10:48:24 AM] You: <voice message omitted>
+[11/3/26, 10:48:34 AM] You: <voice message omitted>
+[11/3/26, 10:49:25 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 10:49:57 AM] You: <voice message omitted>
+[11/3/26, 10:50:29 AM] Pooja Mentor Hopes AI: yes mam🥳🥳🥳🥳🥳
+[11/3/26, 12:02:45 PM] You: <voice message omitted>
+[11/3/26, 12:03:59 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 12:04:34 PM] You: Ok mam
+[11/3/26, 5:59:59 PM] You: <voice message omitted>
+[11/3/26, 6:11:05 PM] Pooja Mentor Hopes AI: I will check and update you mam
+[11/3/26, 6:12:44 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 6:13:23 PM] You: Ok mam
+[11/3/26, 6:39:02 PM] You: <voice message omitted>
+[11/3/26, 6:44:34 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 6:44:47 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/3/26, 6:45:07 PM] You: Ok mam
+[11/4/26, 11:48:22 AM] You: <image omitted>
+[11/4/26, 11:48:55 AM] You: <image omitted>
+[11/4/26, 11:49:21 AM] You: <image omitted>
+[11/4/26, 11:49:43 AM] You: <image omitted>
+[11/4/26, 11:50:12 AM] You: <image omitted>
+[11/4/26, 11:50:27 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 11:50:32 AM] You: <image omitted>
+[11/4/26, 11:50:59 AM] You: <voice message omitted>
+[11/4/26, 11:51:33 AM] You: <image omitted>
+[11/4/26, 11:51:47 AM] Pooja Mentor Hopes AI: one minute mam i will share
+[11/4/26, 11:51:56 AM] You: <image omitted>
+[11/4/26, 11:52:20 AM] You: <image omitted>
+[11/4/26, 11:52:41 AM] You: <image omitted>
+[11/4/26, 11:53:04 AM] You: <image omitted>
+[11/4/26, 11:53:15 AM] Pooja Mentor Hopes AI: <image omitted>
+[11/4/26, 11:53:24 AM] Pooja Mentor Hopes AI: https://www.kaggle.com/code/armane001/pcb-defect-detection-with-yolov8
+[11/4/26, 11:53:27 AM] You: <image omitted>
+[11/4/26, 11:53:37 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 11:53:51 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 11:54:18 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 11:54:38 AM] You: <image omitted>
+[11/4/26, 11:55:40 AM] You: <voice message omitted>
+[11/4/26, 11:56:12 AM] Pooja Mentor Hopes AI: Yes mam
+[11/4/26, 11:56:27 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 11:56:32 AM] You: <voice message omitted>
+[11/4/26, 11:56:39 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:00:04 PM] You: https://github.com/parvinrose/deep
+[11/4/26, 12:00:26 PM] You: <voice message omitted>
+[11/4/26, 12:01:22 PM] Pooja Mentor Hopes AI: yes mam
+[11/4/26, 12:01:25 PM] Pooja Mentor Hopes AI: 5 mins mam
+[11/4/26, 12:01:31 PM] Pooja Mentor Hopes AI: i will review code
+[11/4/26, 12:04:50 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/4/26, 12:05:10 PM] You: Mam
+[11/4/26, 12:05:50 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:07:12 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:08:36 PM] You: <voice message omitted>
+[11/4/26, 12:12:11 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/4/26, 12:12:13 PM] Pooja Mentor Hopes AI: TEST_IMAGES = DATASET_PATH / "test" / "images"
+[11/4/26, 12:13:01 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:13:06 PM] Pooja Mentor Hopes AI: TEST_LABELS = DATASET_PATH / "test" / "labels"
+[11/4/26, 12:15:32 PM] Pooja Mentor Hopes AI: # Check Image and Label Matching
+
+splits = {
+    "Train": (TRAIN_IMAGES, TRAIN_LABELS),
+    "Validation": (VALID_IMAGES, VALID_LABELS),
+    "Test": (TEST_IMAGES, TEST_LABELS)
+}
+
+for name, (image_folder, label_folder) in splits.items():
+
+    images = {f.stem for f in image_folder.iterdir()
+              if f.suffix.lower() in IMAGE_EXTENSIONS}
+
+    labels = {f.stem for f in label_folder.glob("*.txt")}
+
+    print("\n", name)
+    print("Images without labels:", len(images - labels))
+    print("Labels without images:", len(labels - images))
+[11/4/26, 12:15:50 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:16:18 PM] Pooja Mentor Hopes AI: # Check Invalid YOLO Annotations
+
+invalid_count = 0
+
+for label_file in TRAIN_LABELS.glob("*.txt"):
+
+    with open(label_file, "r") as file:
+
+        for line in file:
+
+            values = line.strip().split()
+
+            if len(values) != 5:
+                invalid_count += 1
+                continue
+
+            try:
+                class_id = int(values[0])
+                x, y, w, h = map(float, values[1:])
+
+                if not (
+                    class_id >= 0 and
+                    np.isfinite([x, y, w, h]).all() and
+                    0 <= x <= 1 and
+                    0 <= y <= 1 and
+                    0 < w <= 1 and
+                    0 < h <= 1 and
+                    x - w/2 >= 0 and
+                    x + w/2 <= 1 and
+                    y - h/2 >= 0 and
+                    y + h/2 <= 1
+                ):
+                    invalid_count += 1
+
+            except ValueError:
+                invalid_count += 1
+
+print("Invalid Annotations:", invalid_count)
+[11/4/26, 12:16:57 PM] You: <voice message omitted>
+[11/4/26, 12:17:02 PM] You: <voice message omitted>
+[11/4/26, 12:17:31 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:17:53 PM] You: <voice message omitted>
+[11/4/26, 12:18:44 PM] Pooja Mentor Hopes AI: Okay mam
+[11/4/26, 12:24:38 PM] You: <image omitted> mam correct ha
+[11/4/26, 12:25:01 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:25:31 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 12:41:29 PM] You: <image omitted>
+[11/4/26, 12:42:04 PM] You: mam there 2 annotations come
+[11/4/26, 12:48:40 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 6:39:31 PM] You: <voice message omitted>
+[11/4/26, 6:42:52 PM] You: https://github.com/parvinrose/deep
+[11/4/26, 6:43:05 PM] You: <voice message omitted>
+[11/4/26, 8:11:51 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/4/26, 10:27:10 PM] You: Ok mam
+[11/5/26, 10:01:35 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/5/26, 10:01:46 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/5/26, 2:39:33 PM] You: <voice message omitted>
+[11/5/26, 2:44:10 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/5/26, 2:44:21 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/5/26, 2:45:29 PM] You: Ok mam
+[11/5/26, 3:14:03 PM] Pooja Mentor Hopes AI: 🎉 Congratulations! 🎉
+
+You have been selected as one of the Top Performers of the Week for your consistent project progress, active involvement, and strong commitment to learning. 🌟
+
+Your focused approach towards completing your project tasks and applying your learning is truly commendable. Great job and keep going! 💪✨
+
+To celebrate your achievement, we would love to feature you in our LinkedIn community as well as on Mrs. Ramisha Rani’s LinkedIn profile.
+
+Kindly confirm your consent to share your LinkedIn profile link as part of the announcement.
+
+We’re excited to highlight your success — waiting for your confirmation! 🚀😊
+[11/5/26, 6:17:56 PM] You: <image omitted> mam like rhis come
+[11/5/26, 6:19:10 PM] You: <image omitted> mam like this come
+[11/5/26, 6:21:20 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/5/26, 6:34:05 PM] You: <image omitted>
+[11/5/26, 6:37:37 PM] You: <voice message omitted>
+[11/5/26, 6:38:48 PM] You: <voice message omitted>
+[11/5/26, 6:40:56 PM] Pooja Mentor Hopes AI: Ok mam
+[11/6/26, 10:21:05 AM] You: <image omitted>
+[11/6/26, 10:23:35 AM] You: mam this report of classification
+[11/6/26, 10:24:24 AM] Pooja Mentor Hopes AI: Mam make proper alignment
+[11/6/26, 10:34:32 AM] You: Ok mam
+[11/6/26, 1:51:25 PM] You: <voice message omitted>
+[11/6/26, 2:19:07 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 2:30:42 PM] You: <voice message omitted>
+[11/6/26, 2:32:23 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 2:51:47 PM] You: <image omitted>
+[11/6/26, 2:52:08 PM] You: <voice message omitted>
+[11/6/26, 2:57:32 PM] You: <image omitted>
+[11/6/26, 2:59:20 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:04:11 PM] You: <voice message omitted>
+[11/6/26, 3:05:25 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:12:33 PM] Pooja Mentor Hopes AI: Mam
+[11/6/26, 3:12:45 PM] You: Yes
+[11/6/26, 3:12:49 PM] You: Mam
+[11/6/26, 3:13:15 PM] Pooja Mentor Hopes AI: Did you tried mam
+[11/6/26, 3:13:17 PM] You: <image omitted>
+[11/6/26, 3:13:52 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:15:22 PM] You: mam like ha
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.97      0.94       135
+           1       0.20      0.07      0.10        15
+
+    accuracy                           0.88       150
+   macro avg       0.55      0.52      0.52       150
+weighted avg       0.83      0.88      0.85       150
+[11/6/26, 3:15:40 PM] You: <voice message omitted>
+[11/6/26, 3:15:59 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:16:06 PM] Pooja Mentor Hopes AI: Yes mam
+[11/6/26, 3:18:58 PM] You: <image omitted>
+[11/6/26, 3:19:09 PM] You: mam now correct ha
+[11/6/26, 3:19:36 PM] Pooja Mentor Hopes AI: Yes mam
+[11/6/26, 3:19:45 PM] Pooja Mentor Hopes AI: Next step prediction mam
+[11/6/26, 3:26:26 PM] You: <image omitted>
+[11/6/26, 3:27:03 PM] Pooja Mentor Hopes AI: Super mam 👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻
+[11/6/26, 3:29:09 PM] You: <voice message omitted>
+[11/6/26, 3:29:24 PM] You: https://github.com/parvinrose/deep
+[11/6/26, 3:29:40 PM] You: <voice message omitted>
+[11/6/26, 3:36:29 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:36:54 PM] You: <voice message omitted>
+[11/6/26, 3:37:10 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/6/26, 3:37:14 PM] Pooja Mentor Hopes AI: Super mam 👏🏻👏🏻👏🏻👏🏻👏🏻
+[11/6/26, 3:37:39 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:38:42 PM] You: <voice message omitted>
+[11/6/26, 3:43:01 PM] Pooja Mentor Hopes AI: Yes mam
+[11/6/26, 3:43:51 PM] You: <voice message omitted>
+[11/6/26, 3:47:41 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:47:57 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:49:31 PM] You: <voice message omitted>
+[11/6/26, 3:49:52 PM] You: <voice message omitted>
+[11/6/26, 3:51:17 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:52:13 PM] You: <voice message omitted>
+[11/6/26, 3:52:20 PM] You: <voice message omitted>
+[11/6/26, 3:53:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:53:28 PM] You: <voice message omitted>
+[11/6/26, 3:55:38 PM] Pooja Mentor Hopes AI: from pathlib import Path
+import shutil
+
+# Source: YOLO training output
+SOURCE_DIR = Path("runs/detect/train/weights")
+
+# Destination: PCB project folder
+SAVE_DIR = Path(
+    r"D:\AI PROJECTS\pcb circuit board inspection deeplearning"
+) / "Saved_Models"
+
+SAVE_DIR.mkdir(parents=True, exist_ok=True)
+
+# Save best model
+shutil.copy2(
+    SOURCE_DIR / "best.pt",
+    SAVE_DIR / "best.pt"
+)
+
+# Save last model
+shutil.copy2(
+    SOURCE_DIR / "last.pt",
+    SAVE_DIR / "last.pt"
+)
+
+print("Models saved successfully!")
+print("Best Model:", SAVE_DIR / "best.pt")
+print("Last Model:", SAVE_DIR / "last.pt")
+[11/6/26, 3:55:50 PM] Pooja Mentor Hopes AI: for model_file in SAVE_DIR.glob("*.pt"):
+    print(model_file.name, "-", round(model_file.stat().st_size / (1024 * 1024), 2), "MB")
+[11/6/26, 3:56:15 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 3:56:17 PM] Pooja Mentor Hopes AI: from flask import Flask, render_template, request
+from ultralytics import YOLO
+from pathlib import Path
+import cv2
+
+app = Flask(_name_)
+
+UPLOAD_FOLDER = Path("static/uploads")
+RESULT_FOLDER = Path("static/results")
+
+UPLOAD_FOLDER.mkdir(parents=True, exist_ok=True)
+RESULT_FOLDER.mkdir(parents=True, exist_ok=True)
+
+app.config["UPLOAD_FOLDER"] = str(UPLOAD_FOLDER)
+
+# Load trained YOLO model
+model = YOLO("models/best.pt")
+
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+
+@app.route("/predict", methods=["POST"])
+def predict():
+
+    file = request.files["image"]
+
+    if file.filename == "":
+        return "Please upload an image"
+
+    image_path = UPLOAD_FOLDER / file.filename
+    file.save(str(image_path))
+
+    # YOLO prediction
+    results = model.predict(source=str(image_path))
+
+    # Draw bounding boxes
+    output_path = RESULT_FOLDER / file.filename
+
+    results[0].save(filename=str(output_path))
+
+    return render_template(
+        "result.html",
+        image_path=f"results/{file.filename}"
+    )
+
+
+if _name_ == "_main_":
+    app.run(debug=True)
+[11/6/26, 3:56:21 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 4:00:09 PM] You: <image omitted>
+[11/6/26, 4:00:29 PM] You: <voice message omitted>
+[11/6/26, 4:04:55 PM] Pooja Mentor Hopes AI: Okay mam
+[11/6/26, 4:05:11 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/6/26, 4:06:37 PM] You: Ok mam
+[11/7/26, 7:33:26 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 175 Days
+⏳ Remaining Days: 190 Days
+📆 Remaining Duration Left: 6 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[11/10/26, 11:56:44 AM] You: <voice message omitted>
+[11/10/26, 11:57:56 AM] You: <image omitted>
+[11/10/26, 11:58:17 AM] You: <image omitted>
+[11/10/26, 11:58:32 AM] You: <image omitted>
+[11/10/26, 12:07:45 PM] Pooja Mentor Hopes AI: Good Morning!
+Hi! This is Rubhini.Since Ms.Pooja is on leave till afternonn, i'll be handling the chats. Feel free to reach us.
+[11/10/26, 12:08:16 PM] You: I have double
+[11/10/26, 12:08:42 PM] You: When i reach
+[11/10/26, 12:12:08 PM] You: <voice message omitted>
+[11/10/26, 12:12:15 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 12:13:08 PM] You: <voice message omitted>
+[11/10/26, 12:18:23 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 12:20:26 PM] You: Ok mam
+[11/10/26, 12:21:25 PM] Pooja Mentor Hopes AI: 👍
+[11/10/26, 1:59:40 PM] You: Hi mam
+[11/10/26, 2:18:55 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 2:19:12 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 2:27:02 PM] You: <voice message omitted>
+[11/10/26, 2:27:33 PM] You: <image omitted>
+[11/10/26, 2:28:06 PM] You: <image omitted>
+[11/10/26, 2:28:20 PM] You: <image omitted>
+[11/10/26, 2:28:28 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 2:28:34 PM] You: <voice message omitted>
+[11/10/26, 2:28:53 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 2:29:17 PM] You: <voice message omitted>
+[11/10/26, 2:29:35 PM] You: ok mam
+[11/10/26, 2:29:55 PM] You: <voice message omitted>
+[11/10/26, 2:31:36 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 2:32:47 PM] You: <voice message omitted>
+[11/10/26, 2:34:01 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:00:03 PM] You: <image omitted>
+[11/10/26, 3:00:21 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:00:30 PM] You: <image omitted>
+[11/10/26, 3:00:57 PM] You: <voice message omitted>
+[11/10/26, 3:01:11 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:01:20 PM] You: <image omitted>
+[11/10/26, 3:01:20 PM] You: <image omitted>
+[11/10/26, 3:01:20 PM] You: <image omitted>
+[11/10/26, 3:01:20 PM] You: <image omitted>
+[11/10/26, 3:01:27 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:01:51 PM] You: <voice message omitted>
+[11/10/26, 3:02:26 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:03:33 PM] You: <voice message omitted>
+[11/10/26, 3:04:12 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:04:51 PM] You: <image omitted>
+[11/10/26, 3:05:06 PM] You: <image omitted>
+[11/10/26, 3:06:15 PM] You: <voice message omitted>
+[11/10/26, 3:07:32 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:08:50 PM] You: <voice message omitted>
+[11/10/26, 3:10:12 PM] You: <voice message omitted>
+[11/10/26, 3:11:18 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/10/26, 3:11:34 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/10/26, 3:11:41 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:22:05 PM] You: <voice message omitted>
+[11/10/26, 3:22:40 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:23:18 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:23:51 PM] You: <voice message omitted>
+[11/10/26, 3:24:19 PM] You: <voice message omitted>
+[11/10/26, 3:25:18 PM] Pooja Mentor Hopes AI: Yes mam
+[11/10/26, 3:28:57 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:30:00 PM] You: Ok mam
+[11/10/26, 3:31:44 PM] You: <voice message omitted>
+[11/10/26, 3:32:10 PM] You: <voice message omitted>
+[11/10/26, 3:33:36 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 3:35:49 PM] You: <voice message omitted>
+[11/10/26, 3:36:15 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 4:40:15 PM] You: <voice message omitted>
+[11/10/26, 4:40:58 PM] Pooja Mentor Hopes AI: Yes mam
+[11/10/26, 4:41:19 PM] You: <voice message omitted>
+[11/10/26, 4:42:03 PM] Pooja Mentor Hopes AI: This message was deleted
+[11/10/26, 4:42:08 PM] Pooja Mentor Hopes AI: https://lnkd.in/p/gDk4aAtj
+[11/10/26, 4:42:36 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 4:42:46 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 5:09:45 PM] Pooja Mentor Hopes AI: Mam
+[11/10/26, 5:10:11 PM] You: <voice message omitted>
+[11/10/26, 5:10:31 PM] Pooja Mentor Hopes AI: ok mam
+[11/10/26, 5:10:45 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 5:10:45 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 5:11:06 PM] You: Ok mam
+[11/10/26, 5:20:21 PM] You: <voice message omitted>
+[11/10/26, 5:20:33 PM] You: <voice message omitted>
+[11/10/26, 5:23:05 PM] Pooja Mentor Hopes AI: OK MAM
+[11/10/26, 5:23:28 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 5:24:03 PM] You: <voice message omitted>
+[11/10/26, 5:24:32 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/10/26, 5:24:52 PM] You: Ok mam
+[11/10/26, 6:32:51 PM] You: <voice message omitted>
+[11/10/26, 6:33:31 PM] Pooja Mentor Hopes AI: Okay mam
+[11/11/26, 11:12:33 AM] You: <voice message omitted>
+[11/11/26, 11:24:00 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 11:36:22 AM] You: <video omitted>
+[11/11/26, 11:39:09 AM] Pooja Mentor Hopes AI: i will check and update mam
+[11/11/26, 11:57:23 AM] You: Mam i update in linkedin ha
+[11/11/26, 11:58:55 AM] Pooja Mentor Hopes AI: Mam
+[11/11/26, 11:59:04 AM] Pooja Mentor Hopes AI: Kindly wait mam I'm in meeting mam
+[11/11/26, 11:59:09 AM] Pooja Mentor Hopes AI: Kindly study next
+[11/11/26, 11:59:13 AM] You: Ok mam
+[11/11/26, 11:59:14 AM] Pooja Mentor Hopes AI: I will check and update you mam
+[11/11/26, 11:59:20 AM] You: Ok mam
+[11/11/26, 12:27:41 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/11/26, 12:28:25 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 12:36:48 PM] You: <voice message omitted>
+[11/11/26, 12:37:39 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 1:02:52 PM] You: <video omitted>
+[11/11/26, 1:06:44 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 1:12:01 PM] You: 🚀 Project Showcase: PCB Component Detection Using Deep Learning (YOLOv8)
+
+I’m excited to share my Deep Learning project: PCB Component Detection and Inspection System.
+
+🎯 Project Objective:
+To automate the identification and detection of electronic components on Printed Circuit Boards (PCBs) using Deep Learning and Computer Vision.
+
+🛠️ Technologies Used:
+
+- Python
+- YOLOv8 (Ultralytics)
+- Deep Learning
+- OpenCV
+- Flask
+- HTML, CSS, JavaScript
+
+🔍 Key Features:
+
+- Automatic PCB component detection.
+- Supports 9 different component classes.
+- Bounding box visualization.
+- Component names and confidence scores.
+- Web application for uploading and inspecting PCB images.
+
+📊 Model Performance:
+
+- Precision: 86.62%
+- Recall: 88.30%
+- mAP@50: 86.85%
+- mAP@50-95: 67.48%
+
+💡 What I Learned:
+Through this project, I gained practical experience in dataset preparation, image annotation, model training, model evaluation, object detection, and Flask web application development.
+
+🚀 Future Enhancement:
+I plan to extend this project with a separate PCB defect detection model to identify damaged areas on circuit boards.
+
+This project strengthened my knowledge of Deep Learning and real-time AI application development.
+
+#DeepLearning #YOLOv8 #Python #ComputerVision #MachineLearning #Flask #AIProjects #ObjectDetection #PCBInspection #WomenInTech
+[11/11/26, 1:12:14 PM] You: This description ok va
+[11/11/26, 1:14:21 PM] Pooja Mentor Hopes AI: ok mam
+[11/11/26, 1:14:32 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 1:14:55 PM] You: <voice message omitted>
+[11/11/26, 1:16:34 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 1:17:01 PM] You: Ok mam
+[11/11/26, 1:30:43 PM] You: <image omitted>
+[11/11/26, 1:30:49 PM] You: i posted mam
+[11/11/26, 1:30:56 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/11/26, 1:31:51 PM] You: https://www.linkedin.com/in/parvin-a-528375350/recent-activity/all/
+[11/11/26, 6:34:27 PM] You: <voice message omitted>
+[11/11/26, 6:37:05 PM] Pooja Mentor Hopes AI: Okay mam 🎉🥳 good understanding
+[11/12/26, 6:43:56 PM] You: <voice message omitted>
+[11/12/26, 6:46:02 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/12/26, 6:46:21 PM] You: Ok mam
+[11/12/26, 6:46:32 PM] Pooja Mentor Hopes AI: Good understanding mam🤝👏🏻
+[11/12/26, 6:46:39 PM] Pooja Mentor Hopes AI: Okay mam
+[11/13/26, 10:47:49 AM] Pooja Mentor Hopes AI: 🎉 Congratulations! 🎉
+
+You have been selected as one of the Top Performers of the Week for your consistent project progress, active involvement, and strong commitment to learning. 🌟
+
+Your focused approach towards completing your project tasks and applying your learning is truly commendable. Great job and keep going! 💪✨
+
+To celebrate your achievement, we would love to feature you in our LinkedIn community as well as on Mrs. Ramisha Rani’s LinkedIn profile.
+
+Kindly confirm your consent to share your LinkedIn profile link as part of the announcement.
+
+We’re excited to highlight your success — waiting for your confirmation! 🚀😊
+[11/13/26, 6:28:26 PM] You: <voice message omitted>
+[11/13/26, 6:28:43 PM] Pooja Mentor Hopes AI: In meeting
+[11/13/26, 6:31:11 PM] You: <voice message omitted>
+[11/13/26, 6:50:52 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/14/26, 7:33:32 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 182 Days
+⏳ Remaining Days: 183 Days
+📆 Remaining Duration Left: 6 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[11/16/26, 6:29:42 PM] You: <voice message omitted>
+[11/16/26, 6:29:57 PM] You: <voice message omitted>
+[11/16/26, 6:33:31 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/16/26, 6:33:55 PM] You: Ok mam
+[11/17/26, 12:50:29 PM] You: <voice message omitted>
+[11/17/26, 12:54:59 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 1:11:06 PM] You: <image omitted>
+[11/17/26, 1:12:35 PM] You: <voice message omitted>
+[11/17/26, 1:13:46 PM] Pooja Mentor Hopes AI: Okay mam
+[11/17/26, 1:14:22 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 1:14:43 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 1:15:12 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/17/26, 1:16:02 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 1:17:12 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 1:17:25 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/17/26, 1:17:50 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 1:30:43 PM] You: <voice message omitted>
+[11/17/26, 1:50:44 PM] You: <voice message omitted>
+[11/17/26, 1:50:58 PM] You: <voice message omitted>
+[11/17/26, 2:17:55 PM] Pooja Mentor Hopes AI: Yes mam🥳🥳
+[11/17/26, 2:18:13 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 2:19:30 PM] You: Ok mam
+[11/17/26, 2:21:39 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 3:16:51 PM] You: <voice message omitted>
+[11/17/26, 3:18:29 PM] Pooja Mentor Hopes AI: PAC (Partial Autocorrelation) tells us the direct relationship between today's value and a particular previous value, ignoring the effect of values in between.
+[11/17/26, 3:18:50 PM] Pooja Mentor Hopes AI: Lag 1 = Thursday
+Lag 2 = Wednesday
+[11/17/26, 3:19:27 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 3:20:01 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 3:20:07 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/17/26, 3:27:17 PM] You: <voice message omitted>
+[11/17/26, 3:28:20 PM] Pooja Mentor Hopes AI: Yes mam
+[11/17/26, 6:27:59 PM] You: <voice message omitted>
+[11/17/26, 6:30:19 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:14:26 PM] You: <image omitted>
+[11/18/26, 1:15:28 PM] You: <voice message omitted>
+[11/18/26, 1:15:49 PM] You: <voice message omitted>
+[11/18/26, 1:17:08 PM] Pooja Mentor Hopes AI: Okay mam
+[11/18/26, 1:17:22 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:17:58 PM] You: <voice message omitted>
+[11/18/26, 1:18:23 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:18:55 PM] You: Ok mam
+[11/18/26, 1:19:29 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/18/26, 1:19:31 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:20:01 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:20:13 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:21:57 PM] You: <voice message omitted>
+[11/18/26, 1:21:58 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:22:28 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:22:42 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:22:56 PM] Pooja Mentor Hopes AI: This message was deleted
+[11/18/26, 1:23:50 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:24:01 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:24:37 PM] You: <voice message omitted>
+[11/18/26, 1:25:15 PM] You: <voice message omitted>
+[11/18/26, 1:25:17 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:25:59 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:27:34 PM] Pooja Mentor Hopes AI: <image omitted>
+[11/18/26, 1:27:38 PM] Pooja Mentor Hopes AI: training_size = round(len(data1) * 0.80)
+print(training_size)
+[11/18/26, 1:28:05 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:28:15 PM] Pooja Mentor Hopes AI: X_train = data1[:training_size]
+X_test = data1[training_size:]
+
+print(X_train)
+print(X_test)
+[11/18/26, 1:29:26 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:29:44 PM] Pooja Mentor Hopes AI: <image omitted> X_train output:
+[11/18/26, 1:29:55 PM] Pooja Mentor Hopes AI: <image omitted> Index	Marks
+0	10
+1	20
+2	30
+3	40
+4	50
+5	60
+6	70
+7	80
+
+X_test output
+[11/18/26, 1:30:06 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:31:17 PM] You: <voice message omitted>
+[11/18/26, 1:32:47 PM] You: <voice message omitted>
+[11/18/26, 1:33:17 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:33:33 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 1:33:48 PM] You: <voice message omitted>
+[11/18/26, 1:34:14 PM] You: <voice message omitted>
+[11/18/26, 2:20:28 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 2:20:40 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 2:21:08 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 3:25:12 PM] You: <voice message omitted>
+[11/18/26, 3:29:08 PM] Pooja Mentor Hopes AI: meeting with mam i will check and update
+[11/18/26, 4:36:25 PM] Pooja Mentor Hopes AI: Super mam good understanding 🥳🥳🥳🥳🥳🥳🥳
+[11/18/26, 4:36:33 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/18/26, 6:21:37 PM] You: <voice message omitted>
+[11/18/26, 6:27:22 PM] Pooja Mentor Hopes AI: Okay mam
+[11/19/26, 6:36:40 PM] You: <voice message omitted>
+[11/19/26, 6:40:40 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/19/26, 6:41:05 PM] You: <voice message omitted>
+[11/19/26, 6:43:08 PM] Pooja Mentor Hopes AI: Okay mam
+[11/20/26, 11:24:21 AM] Pooja Mentor Hopes AI: 🎉 Congratulations! 🎉
+
+You have been selected as one of the Top Performers of the Week for your consistent project progress, active involvement, and strong commitment to learning. 🌟
+
+Your focused approach towards completing your project tasks and applying your learning is truly commendable. Great job and keep going! 💪✨
+
+To celebrate your achievement, we would love to feature you in our LinkedIn community as well as on Mrs. Ramisha Rani’s LinkedIn profile.
+
+Kindly confirm your consent to share your LinkedIn profile link as part of the announcement.
+
+We’re excited to highlight your success — waiting for your confirmation! 🚀😊
+[11/20/26, 6:39:17 PM] You: <image omitted>
+[11/20/26, 6:40:08 PM] You: <image omitted>
+[11/20/26, 6:41:00 PM] You: <voice message omitted>
+[11/20/26, 6:42:23 PM] You: <voice message omitted>
+[11/20/26, 6:42:28 PM] Pooja Mentor Hopes AI: Okay mam 🥳🥳
+[11/20/26, 6:43:10 PM] Pooja Mentor Hopes AI: Okay mam
+[11/21/26, 7:33:36 AM] Pooja Mentor Hopes AI: Hi Parvin A 👋,
+
+Just checking in regarding your mentorship progress
+
+I wanted to personally follow up and understand how your learning journey is going so far.
+
+📚 Your Current Mentorship Progress:
+
+📅 Enrolled Date: 16-05-2026
+🏁 Mentorship End Date: 16-05-2027
+
+✅ Total Days Completed: 189 Days
+⏳ Remaining Days: 176 Days
+📆 Remaining Duration Left: 5 Months
+
+Kindly take 1 minute to submit your feedback and progress update through the form below 👇
+📝 Feedback Form:
+https://forms.gle/v8kbn61mH9ZgV2zM6
+
+What help or support are you expecting from our side to fast-track your learning and achieve quicker desired results?
+
+Your consistency matters a lot!
+
+Waiting for your update in the next reply 🙌
+[11/21/26, 12:47:30 PM] Pooja Mentor Hopes AI: <image omitted> 🔔 HOPE AI LEARNER SUCCESS MEET 2026 – HAPPENING TODAY!
+
+Join us for exclusive industry insights and career opportunities in AI!
+
+⏰ Live Today at 7:30 PM
+
+⚠️ Registration is Mandatory!
+
+Register here: https://forms.gle/QK9LYb9Gfgb2RtLa9
+[11/21/26, 12:47:30 PM] Pooja Mentor Hopes AI: <audio omitted>
+[11/21/26, 12:49:52 PM] You: 👍
+[11/21/26, 4:26:20 PM] Pooja Mentor Hopes AI: Email: parvin90523@gmail.com
+Name: Parvin A
+Mobile Number: 8220658432
+Current Module: Week 12: Time Series Analysis
+Last Studied: This week
+Last Date: Fri Nov 20 2026 00:00:00 GMT+0530 (India Standard Time)
+Feedback: Yes I can understand but it will take some time to understand the topic.
+Anything: I have a basic understanding of Python, Machine Learning, Data Science, Deep Learning, and Time Series Analysis. I know what these fields are and understand the different concepts involved in each of them.
+
+I also have an idea of the concepts covered in Data Science and Deep Learning, as well as the different techniques used in Time Series Analysis.
+
+However, I don't want to stop with just theoretical knowledge. I want to improve my skills, gain a deeper understanding of each concept, strengthen my practical knowledge, and become more confident in implementing them.
+
+I would like your guidance on how I can improve myself further and become better in these fields.
+Mentor Name: 7305067047(Ms.Pooja)
+Mentor Reply Time Taken: ⏱ Quick Response (15–30 minutes)
+[11/21/26, 4:26:32 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/21/26, 5:33:42 PM] You: <voice message omitted>
+[11/21/26, 5:34:08 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/23/26, 2:40:25 PM] You: You deleted this message
+[11/23/26, 2:40:36 PM] - [Call]
+[11/23/26, 2:40:44 PM] Pooja Mentor Hopes AI: Mam
+[11/23/26, 2:41:20 PM] You: <voice message omitted>
+[11/23/26, 2:41:58 PM] Pooja Mentor Hopes AI: Okay mam take care mam
+[11/24/26, 6:12:35 PM] You: You deleted this message
+[11/24/26, 6:12:50 PM] You: You deleted this message
+[11/24/26, 6:22:54 PM] You: <voice message omitted>
+[11/24/26, 6:36:21 PM] Pooja Mentor Hopes AI: Ok mam good understanding mam
+[11/24/26, 6:36:36 PM] Pooja Mentor Hopes AI: Ok mam
+[11/25/26, 11:44:26 AM] Pooja Mentor Hopes AI: how was your health mam
+[11/25/26, 11:44:48 AM] You: Mam i want to hospital mam
+[11/25/26, 11:45:52 AM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/25/26, 11:46:12 AM] You: Ok mam
+[11/26/26, 6:54:59 PM] You: <voice message omitted>
+[11/26/26, 6:55:17 PM] Pooja Mentor Hopes AI: <voice message omitted>
+[11/26/26, 6:55:30 PM] You: Yes ok mam
+[11/26/26, 6:56:58 PM] Pooja Mentor Hopes AI: <voice message omitted>
